@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#152233">
+    <title>Prayers from Scripture</title>
+    <style>
+        :root {
+            color-scheme: dark;
+            --page: #152233;
+            --surface: #1d2b3e;
+            --ink: #fdecc1;
+            --accent: #e9bd72;
+            --border: #625643;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--page);
+            color: var(--ink);
+            font-family: Arial, sans-serif;
+        }
+
+        button {
+            color: inherit;
+        }
+
+        [hidden] {
+            display: none !important;
+        }
+
+        .app {
+            width: min(100%, 500px);
+            min-height: 100vh;
+            margin: 0 auto;
+            background: var(--page);
+        }
+
+        .home {
+            padding: 48px 28px;
+        }
+
+        .brand {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .cross {
+            width: 52px;
+            height: 52px;
+            fill: var(--accent);
+        }
+
+        .brand h1 {
+            margin: 22px 0 0;
+            font: bold 28px/1.2 Georgia, serif;
+            text-align: center;
+        }
+
+        .rule {
+            width: 48px;
+            height: 2px;
+            margin: 20px auto 24px;
+            border: 0;
+            background: var(--accent);
+        }
+
+        .main-menu {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 8px;
+            margin-bottom: 24px;
+        }
+
+        .menu-item {
+            min-height: 48px;
+            padding: 8px 6px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            background: var(--surface);
+            color: var(--accent);
+            font: bold 13px/1.3 Arial, sans-serif;
+            cursor: pointer;
+        }
+
+        .menu-item:hover {
+            border-color: var(--accent);
+        }
+
+        .prayer-heading,
+        .more-heading {
+            margin: 0;
+            font: bold 23px/1.3 Georgia, serif;
+        }
+
+        .reference {
+            margin: 4px 0 0;
+            color: var(--accent);
+            font-size: 14px;
+        }
+
+        .scripture {
+            margin: 16px 0 0;
+            font: 20px/1.65 Georgia, serif;
+            white-space: pre-line;
+        }
+
+        .section-divider {
+            height: 1px;
+            margin: 28px 0 22px;
+            border: 0;
+            background: var(--border);
+        }
+
+        .more-description {
+            margin: 6px 0 18px;
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        .prayer-list {
+            display: grid;
+            gap: 12px;
+        }
+
+        .prayer-card {
+            width: 100%;
+            padding: 14px 18px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            background: var(--surface);
+            text-align: left;
+            cursor: pointer;
+            transition: border-color 120ms ease, transform 120ms ease;
+        }
+
+        .prayer-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-1px);
+        }
+
+        .menu-item:focus-visible,
+        .prayer-card:focus-visible,
+        .back:focus-visible {
+            outline: 3px solid #fdecc1;
+            outline-offset: 3px;
+        }
+
+        .card-title {
+            display: block;
+            font: bold 18px/1.4 Georgia, serif;
+        }
+
+        .card-reference {
+            display: block;
+            margin-top: 4px;
+            color: var(--accent);
+            font-size: 14px;
+        }
+
+        .detail {
+            padding: 32px 28px 48px;
+        }
+
+        .back {
+            padding: 8px;
+            border: 0;
+            border-radius: 4px;
+            background: transparent;
+            color: var(--accent);
+            font: 16px Arial, sans-serif;
+            cursor: pointer;
+        }
+
+        .back:hover {
+            background: rgb(233 189 114 / 12%);
+        }
+
+        .detail h2 {
+            margin: 24px 0 0;
+            font: bold 28px/1.25 Georgia, serif;
+        }
+
+        .detail .reference {
+            margin-top: 6px;
+            font-size: 15px;
+        }
+
+        .detail .rule {
+            margin: 20px 0 22px;
+        }
+
+        .detail-text {
+            margin: 0;
+            font: 20px/1.65 Georgia, serif;
+            white-space: pre-line;
+        }
+
+        @media (max-width: 380px) {
+            .home {
+                padding: 36px 22px;
+            }
+
+            .brand h1 {
+                font-size: 26px;
+            }
+
+            .scripture,
+            .detail-text {
+                font-size: 19px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="app">
+        <section class="home" id="home">
+            <header class="brand">
+                <svg class="cross" viewBox="0 0 48 48" role="img" aria-label="Cross">
+                    <path d="M20 7h8v12h12v8H28v14h-8V27H8v-8h12z"></path>
+                </svg>
+                <h1>Prayers from Scripture</h1>
+            </header>
+
+            <hr class="rule">
+
+            <nav class="main-menu" aria-label="Main menu">
+                <button class="menu-item" id="menu-lords-prayer" type="button">Lord’s Prayer</button>
+                <button class="menu-item" id="menu-prayer-library" type="button">Prayer Library</button>
+                <button class="menu-item" id="menu-about" type="button">About</button>
+            </nav>
+
+            <section aria-labelledby="lords-prayer-heading">
+                <h2 class="prayer-heading" id="lords-prayer-heading">The Lord’s Prayer</h2>
+                <p class="reference">Matthew 6:9-13 (KJV)</p>
+                <p class="scripture">Our Father which art in heaven, Hallowed be thy name.
+
+Thy kingdom come. Thy will be done in earth, as it is in heaven.
+
+Give us this day our daily bread.
+
+And forgive us our debts, as we forgive our debtors.
+
+And lead us not into temptation, but deliver us from evil: For thine is the kingdom, and the power, and the glory, for ever. Amen.</p>
+            </section>
+
+            <hr class="section-divider">
+
+            <section aria-labelledby="more-prayers-heading">
+                <h2 class="more-heading" id="more-prayers-heading">More prayers from Scripture</h2>
+                <p class="more-description">Select a prayer to read it from the King James Bible.</p>
+                <div class="prayer-list" id="prayer-list"></div>
+            </section>
+        </section>
+
+        <section class="detail" id="detail" aria-live="polite" hidden>
+            <button class="back" id="back" type="button">Back to menu</button>
+            <h2 id="detail-title"></h2>
+            <p class="reference" id="detail-reference"></p>
+            <hr class="rule">
+            <p class="detail-text" id="detail-text"></p>
+        </section>
+    </main>
+
+    <script>
+        const prayers = [
+            {
+                title: "The Prayer of Jabez",
+                reference: "1 Chronicles 4:10",
+                paragraphs: [
+                    "And Jabez called on the God of Israel, saying, Oh that thou wouldest bless me indeed, and enlarge my coast, and that thine hand might be with me, and that thou wouldest keep me from evil, that it may not grieve me! And God granted him that which he requested."
+                ]
+            },
+            {
+                title: "Hannah's Prayer",
+                reference: "1 Samuel 2:1-2, 6-8, 10",
+                paragraphs: [
+                    "And Hannah prayed, and said, My heart rejoiceth in the LORD, mine horn is exalted in the LORD: my mouth is enlarged over mine enemies; because I rejoice in thy salvation.",
+                    "There is none holy as the LORD: for there is none beside thee: neither is there any rock like our God.",
+                    "The LORD killeth, and maketh alive: he bringeth down to the grave, and bringeth up.",
+                    "The LORD maketh poor, and maketh rich: he bringeth low, and lifteth up.",
+                    "He raiseth up the poor out of the dust, and lifteth up the beggar from the dunghill, to set them among princes, and to make them inherit the throne of glory: for the pillars of the earth are the LORD'S, and he hath set the world upon them.",
+                    "The adversaries of the LORD shall be broken to pieces; out of heaven shall he thunder upon them: the LORD shall judge the ends of the earth; and he shall give strength unto his king, and exalt the horn of his anointed."
+                ]
+            },
+            {
+                title: "Solomon's Prayer",
+                reference: "1 Kings 8:23-24, 27-30",
+                paragraphs: [
+                    "And he said, LORD God of Israel, there is no God like thee, in heaven above, or on earth beneath, who keepest covenant and mercy with thy servants that walk before thee with all their heart:",
+                    "Who hast kept with thy servant David my father that thou promisedst him: thou spakest also with thy mouth, and hast fulfilled it with thine hand, as it is this day.",
+                    "But will God indeed dwell on the earth? behold, the heaven and heaven of heavens cannot contain thee; how much less this house that I have builded?",
+                    "Yet have thou respect unto the prayer of thy servant, and to his supplication, O LORD my God, to hearken unto the cry and to the prayer, which thy servant prayeth before thee to day:",
+                    "That thine eyes may be open toward this house night and day, even toward the place of which thou hast said, My name shall be there: that thou mayest hearken unto the prayer which thy servant shall make toward this place.",
+                    "And hearken thou to the supplication of thy servant, and of thy people Israel, when they shall pray toward this place: and hear thou in heaven thy dwelling place: and when thou hearest, forgive."
+                ]
+            },
+            {
+                title: "David's Prayer of Repentance",
+                reference: "Psalm 51:1-4, 10-12",
+                paragraphs: [
+                    "Have mercy upon me, O God, according to thy lovingkindness: according unto the multitude of thy tender mercies blot out my transgressions.",
+                    "Wash me throughly from mine iniquity, and cleanse me from my sin.",
+                    "For I acknowledge my transgressions: and my sin is ever before me.",
+                    "Against thee, thee only, have I sinned, and done this evil in thy sight: that thou mightest be justified when thou speakest, and be clear when thou judgest.",
+                    "Create in me a clean heart, O God; and renew a right spirit within me.",
+                    "Cast me not away from thy presence; and take not thy holy spirit from me.",
+                    "Restore unto me the joy of thy salvation; and uphold me with thy free spirit."
+                ]
+            },
+            {
+                title: "Jonah's Prayer",
+                reference: "Jonah 2:2-9",
+                paragraphs: [
+                    "And said, I cried by reason of mine affliction unto the LORD, and he heard me; out of the belly of hell cried I, and thou heardest my voice.",
+                    "For thou hadst cast me into the deep, in the midst of the seas; and the floods compassed me about: all thy billows and thy waves passed over me.",
+                    "Then I said, I am cast out of thy sight; yet I will look again toward thy holy temple.",
+                    "The waters compassed me about, even to the soul: the depth closed me round about, the weeds were wrapped about my head.",
+                    "I went down to the bottoms of the mountains; the earth with her bars was about me for ever: yet hast thou brought up my life from corruption, O LORD my God.",
+                    "When my soul fainted within me I remembered the LORD: and my prayer came in unto thee, into thine holy temple.",
+                    "They that observe lying vanities forsake their own mercy.",
+                    "But I will sacrifice unto thee with the voice of thanksgiving; I will pay that that I have vowed. Salvation is of the LORD."
+                ]
+            },
+            {
+                title: "Jesus' Prayer for His Disciples",
+                reference: "John 17:1, 9-11, 15, 20-21, 24-26",
+                paragraphs: [
+                    "These words spake Jesus, and lifted up his eyes to heaven, and said, Father, the hour is come; glorify thy Son, that thy Son also may glorify thee:",
+                    "I pray for them: I pray not for the world, but for them which thou hast given me; for they are thine.",
+                    "And all mine are thine, and thine are mine; and I am glorified in them.",
+                    "And now I am no more in the world, but these are in the world, and I come to thee. Holy Father, keep through thine own name those whom thou hast given me, that they may be one, as we are.",
+                    "I pray not that thou shouldest take them out of the world, but that thou shouldest keep them from the evil.",
+                    "Neither pray I for these alone, but for them also which shall believe on me through their word;",
+                    "That they all may be one; as thou, Father, art in me, and I in thee, that they also may be one in us: that the world may believe that thou hast sent me.",
+                    "Father, I will that they also, whom thou hast given me, be with me where I am; that they may behold my glory, which thou hast given me: for thou lovedst me before the foundation of the world.",
+                    "O righteous Father, the world hath not known thee: but I have known thee, and these have known that thou hast sent me.",
+                    "And I have declared unto them thy name, and will declare it: that the love wherewith thou hast loved me may be in them, and I in them."
+                ]
+            },
+            {
+                title: "Jesus in Gethsemane",
+                reference: "Matthew 26:39, 42",
+                paragraphs: [
+                    "And he went a little further, and fell on his face, and prayed, saying, O my Father, if it be possible, let this cup pass from me: nevertheless not as I will, but as thou wilt.",
+                    "He went away again the second time, and prayed, saying, O my Father, if this cup may not pass away from me, except I drink it, thy will be done."
+                ]
+            },
+            {
+                title: "The Priestly Blessing",
+                reference: "Numbers 6:24-26",
+                paragraphs: [
+                    "The LORD bless thee, and keep thee:",
+                    "The LORD make his face shine upon thee, and be gracious unto thee:",
+                    "The LORD lift up his countenance upon thee, and give thee peace."
+                ]
+            }
+        ];
+
+        const home = document.querySelector("#home");
+        const detail = document.querySelector("#detail");
+        const list = document.querySelector("#prayer-list");
+        let homeScrollPosition = 0;
+
+        prayers.forEach((prayer, index) => {
+            const card = document.createElement("button");
+            card.className = "prayer-card";
+            card.type = "button";
+            card.setAttribute("aria-label", `${prayer.title}, ${prayer.reference}`);
+
+            const title = document.createElement("span");
+            title.className = "card-title";
+            title.textContent = prayer.title;
+
+            const reference = document.createElement("span");
+            reference.className = "card-reference";
+            reference.textContent = prayer.reference;
+
+            card.append(title, reference);
+            card.addEventListener("click", () => showPrayer(index));
+            list.append(card);
+        });
+
+        function showPrayer(index) {
+            const prayer = prayers[index];
+            showDetail(prayer.title, prayer.reference, prayer.paragraphs.join("\n\n"));
+        }
+
+        function showDetail(title, reference, text) {
+            homeScrollPosition = window.scrollY;
+            document.querySelector("#detail-title").textContent = title;
+            document.querySelector("#detail-reference").textContent = reference;
+            document.querySelector("#detail-text").textContent = text;
+            home.hidden = true;
+            detail.hidden = false;
+            window.scrollTo(0, 0);
+            document.querySelector("#back").focus();
+        }
+
+        function scrollToSection(selector) {
+            document.querySelector(selector).scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+
+        function showHome() {
+            detail.hidden = true;
+            home.hidden = false;
+            window.scrollTo(0, homeScrollPosition);
+        }
+
+        document.querySelector("#menu-lords-prayer").addEventListener("click", () => {
+            scrollToSection("#lords-prayer-heading");
+        });
+        document.querySelector("#menu-prayer-library").addEventListener("click", () => {
+            scrollToSection("#more-prayers-heading");
+        });
+        document.querySelector("#menu-about").addEventListener("click", () => {
+            showDetail(
+                "About this app",
+                "An offline collection of Bible prayers",
+                "This app brings together the complete Lord’s Prayer and selected prayers from the King James Version of the Bible.\n\nUse the Prayer Library to browse prayers from Scripture. Each entry includes its Bible reference so you can read the passage in context."
+            );
+        });
+
+        document.querySelector("#back").addEventListener("click", showHome);
+        document.addEventListener("keydown", event => {
+            if (event.key === "Escape" && !detail.hidden) {
+                showHome();
+            }
+        });
+    </script>
+</body>
+</html>

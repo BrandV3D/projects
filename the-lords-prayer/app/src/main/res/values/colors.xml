@@ -1,6 +1,9 @@
 <resources>
-    <color name="page_background">#F7F5EF</color>
-    <color name="ink">#26352F</color>
-    <color name="accent">#285447</color>
-    <color name="icon_background">#285447</color>
+    <color name="page_background">#152233</color>
+    <color name="surface">#1D2B3E</color>
+    <color name="ink">#FDECC1</color>
+    <color name="accent">#E9BD72</color>
+    <color name="card_border">#625643</color>
+    <color name="divider">#625643</color>
+    <color name="icon_background">#152233</color>
 </resources>

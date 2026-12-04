@@ -1,0 +1,120 @@
+{
+    "logs": [
+        {
+            "outputFile": "C:\\Users\\b4vol\\.gradle\\daemon\\8.14.3\\com.example.thelordsprayer.app-debug-4:\\values_values.arsc.flat",
+            "map": [
+                {
+                    "source": "D:\\VS\\GithubVScodeMobileVSCodroid\\projects\\the-lords-prayer\\app\\src\\main\\res\\values\\colors.xml",
+                    "from": {
+                        "startLines": "3,4,2,1",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "107,149,68,17",
+                        "endColumns": "40,49,37,49",
+                        "endOffsets": "143,194,101,62"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,96,146,184",
+                        "endColumns": "40,49,37,49",
+                        "endOffsets": "91,141,179,229"
+                    }
+                },
+                {
+                    "source": "D:\\VS\\GithubVScodeMobileVSCodroid\\projects\\the-lords-prayer\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "1,2,9,5,3,4,6,8,7",
+                        "startColumns": "4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "17,72,910,275,134,202,328,802,724",
+                        "endColumns": "53,60,59,51,66,71,394,106,76",
+                        "endOffsets": "66,128,965,322,196,269,718,904,796"
+                    },
+                    "to": {
+                        "startLines": "6,7,8,9,10,11,12,13,14",
+                        "startColumns": "4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "234,288,349,409,461,528,600,995,1102",
+                        "endColumns": "53,60,59,51,66,71,394,106,76",
+                        "endOffsets": "283,344,404,456,523,595,990,1097,1174"
+                    }
+                },
+                {
+                    "source": "D:\\VS\\GithubVScodeMobileVSCodroid\\projects\\the-lords-prayer\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "17",
+                        "endLines": "8",
+                        "endColumns": "12",
+                        "endOffsets": "509"
+                    },
+                    "to": {
+                        "startLines": "15",
+                        "startColumns": "4",
+                        "startOffsets": "1179",
+                        "endLines": "22",
+                        "endColumns": "12",
+                        "endOffsets": "1664"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "com.example.thelordsprayer.app-debug-4:/values_values.arsc.flat",
+            "map": [
+                {
+                    "source": "D:\\VS\\GithubVScodeMobileVSCodroid\\projects\\the-lords-prayer\\app\\src\\main\\res\\values\\colors.xml",
+                    "from": {
+                        "startLines": "4,5,6,7,3,1,2",
+                        "startColumns": "4,4,4,4,4,4,4",
+                        "startOffsets": "150,192,239,282,111,17,68",
+                        "endColumns": "40,45,41,49,37,49,41",
+                        "endOffsets": "186,233,276,327,144,62,105"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8",
+                        "startColumns": "4,4,4,4,4,4,4",
+                        "startOffsets": "55,96,142,184,234,272,322",
+                        "endColumns": "40,45,41,49,37,49,41",
+                        "endOffsets": "91,137,179,229,267,317,359"
+                    }
+                },
+                {
+                    "source": "D:\\VS\\GithubVScodeMobileVSCodroid\\projects\\the-lords-prayer\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "14,15,13,-1,-1,12,-1,-1,-1,-1,11,9,10,-1,-1",
+                        "startColumns": "4,4,4,-1,-1,4,-1,-1,-1,-1,4,4,4,-1,-1",
+                        "startOffsets": "1192,1275,1136,-1,-1,1081,-1,-1,-1,-1,1035,910,971,-1,-1",
+                        "endColumns": "81,293,54,-1,-1,53,-1,-1,-1,-1,44,59,62,-1,-1",
+                        "endOffsets": "1269,1564,1186,-1,-1,1130,-1,-1,-1,-1,1075,965,1029,-1,-1"
+                    },
+                    "to": {
+                        "startLines": "9,10,11,12,13,14,15,16,17,18,19,20,21,22,23",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "364,446,740,795,849,910,964,1016,1083,1155,1550,1595,1655,1718,1825",
+                        "endColumns": "81,293,54,53,60,53,51,66,71,394,44,59,62,106,76",
+                        "endOffsets": "441,735,790,844,905,959,1011,1078,1150,1545,1590,1650,1713,1820,1897"
+                    }
+                },
+                {
+                    "source": "D:\\VS\\GithubVScodeMobileVSCodroid\\projects\\the-lords-prayer\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "17",
+                        "endLines": "9",
+                        "endColumns": "12",
+                        "endOffsets": "578"
+                    },
+                    "to": {
+                        "startLines": "24",
+                        "startColumns": "4",
+                        "startOffsets": "1902",
+                        "endLines": "32",
+                        "endColumns": "12",
+                        "endOffsets": "2455"
+                    }
+                }
+            ]
+        }
+    ]
+}

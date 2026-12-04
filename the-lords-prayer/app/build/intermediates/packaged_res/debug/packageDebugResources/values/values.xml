@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#E9BD72</color>
+    <color name="card_border">#625643</color>
+    <color name="divider">#625643</color>
+    <color name="icon_background">#152233</color>
+    <color name="ink">#FDECC1</color>
+    <color name="page_background">#152233</color>
+    <color name="surface">#1D2B3E</color>
+    <string name="about_subtitle">An offline collection of Bible prayers</string>
+    <string name="about_text">This app brings together the complete Lord’s Prayer and selected prayers from the King James Version of the Bible.\n\nUse the Prayer Library to browse prayers from Scripture. Each entry includes its Bible reference so you can read the passage in context.</string>
+    <string name="about_title">About this app</string>
+    <string name="app_name">The Lords Prayer</string>
+    <string name="app_title">Prayers from Scripture</string>
+    <string name="back_to_menu">Back to menu</string>
+    <string name="cross_description">Cross</string>
+    <string name="lords_prayer_heading">The Lord’s Prayer</string>
+    <string name="lords_prayer_reference">Matthew 6:9-13 (KJV)</string>
+    <string name="lords_prayer_text">Our Father which art in heaven, Hallowed be thy name.\n\nThy kingdom come. Thy will be done in earth, as it is in heaven.\n\nGive us this day our daily bread.\n\nAnd forgive us our debts, as we forgive our debtors.\n\nAnd lead us not into temptation, but deliver us from evil: For thine is the kingdom, and the power, and the glory, for ever. Amen.</string>
+    <string name="menu_about">About</string>
+    <string name="menu_lords_prayer">Lord’s Prayer</string>
+    <string name="menu_prayer_library">Prayer Library</string>
+    <string name="more_prayers_description">Select a prayer to read it from the King James Bible.</string>
+    <string name="more_prayers_heading">More prayers from Scripture</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:statusBarColor">@color/page_background</item>
+        <item name="android:navigationBarColor">@color/page_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
