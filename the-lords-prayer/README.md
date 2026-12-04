@@ -1,6 +1,6 @@
 # The Lords Prayer
 
-A small offline Android app displaying the complete Lord's Prayer and other King James Bible prayers. The main menu links to the prayer, prayer library, and app information. Its navy-and-gold interface follows the launcher artwork.
+A small offline Android and iPhone app displaying the complete Lord's Prayer and other King James Bible prayers. The main menu links to the prayer, prayer library, and app information. Its navy-and-gold interface follows the launcher artwork. The app is named "The Lord's Prayer" on both platforms.
 
 ## Build the APK
 
@@ -15,3 +15,7 @@ Screenshots of the main prayer screen, prayer menu, and each prayer detail scree
 ## Browser preview
 
 Open `preview.html` in a modern browser to try the main menu, prayer collection, and detail navigation without building or installing the Android app.
+
+## iPhone app
+
+Open `ios/TheLordsPrayer.xcodeproj` in Xcode and run the **TheLordsPrayer** scheme on an iPhone simulator or device. The native SwiftUI app includes the Lord’s Prayer, an offline library of eight prayers, and an About screen. It supports iOS 17 and later.
